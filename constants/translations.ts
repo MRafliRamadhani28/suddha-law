@@ -145,6 +145,19 @@ export const t = {
     phone:        { id: "Telepon",             en: "Phone" },
     email:        { id: "Email",               en: "Email" },
   },
+
+  teamDetail: {
+    backLabel:          { id: "Kembali ke Beranda",       en: "Back to Home" },
+    educationLabel:     { id: "Pendidikan",               en: "Education" },
+    specializationLabel:{ id: "Spesialisasi",             en: "Specialisation" },
+    bioLabel:           { id: "Profil Profesional",       en: "Professional Profile" },
+    contactCta:         { id: "Konsultasi via WhatsApp",  en: "Consult via WhatsApp" },
+    contactTitle:       { id: "Hubungi Kami",             en: "Contact Us" },
+    otherTeamTitle:     { id: "Tim Lainnya",              en: "Other Team Members" },
+    prev:               { id: "Sebelumnya",               en: "Previous" },
+    next:               { id: "Berikutnya",               en: "Next" },
+    viewProfile:        { id: "Lihat Profil",             en: "View Profile" },
+  },
 } as const;
 
 export function tx(key: { id: string; en: string }, lang: Lang): string {
