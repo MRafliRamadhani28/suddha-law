@@ -3,7 +3,7 @@
 import Link from "next/link";
 import type { ElementType } from "react";
 import {
-  ArrowLeft, Phone, CheckCircle2, ArrowRight,
+  ArrowLeft, Phone, Mail, MapPin, CheckCircle2, ArrowRight,
   Briefcase, Scale, Home, Lightbulb, CreditCard,
 } from "lucide-react";
 import { practices, companyInfo, type Practice } from "@/constants/data";
@@ -53,7 +53,7 @@ export default function PracticeDetailClient({ practice, prevPractice, nextPract
               </div>
               <div>
                 <p className="text-suddha-gold text-xs tracking-[0.2em] uppercase font-semibold mb-1">
-                  {lang === "en" ? "Practice Area" : "Bidang Jasa Hukum"}
+                  {tx(t.practiceDetail.eyebrow, lang)}
                 </p>
                 <h1 className="font-display font-bold text-white text-4xl md:text-5xl lg:text-6xl leading-tight">
                   {title}
@@ -76,11 +76,11 @@ export default function PracticeDetailClient({ practice, prevPractice, nextPract
               {/* Description */}
               <div className="mb-12">
                 <p className="text-suddha-gold font-semibold text-sm mb-3">
-                  {lang === "en" ? "About This Service" : "Tentang Layanan Ini"}
+                  {tx(t.practiceDetail.aboutLabel, lang)}
                 </p>
                 <h2 className="font-display font-bold text-suddha-blue text-3xl md:text-4xl leading-tight mb-6">
-                  {lang === "en" ? "Trusted" : "Solusi Hukum"}
-                  <span className="italic text-suddha-gold"> {lang === "en" ? "Legal Solutions" : "Terpercaya"}</span>
+                  {tx(t.practiceDetail.aboutHeading, lang)}
+                  <span className="italic text-suddha-gold"> {tx(t.practiceDetail.aboutHeadingAccent, lang)}</span>
                 </h2>
                 <div className="h-1 w-12 bg-suddha-gold mb-6" />
                 <p className="text-gray-700 text-base leading-relaxed">
@@ -94,8 +94,8 @@ export default function PracticeDetailClient({ practice, prevPractice, nextPract
                   {tx(t.practiceDetail.servicesTitle, lang)}
                 </p>
                 <h2 className="font-display font-bold text-suddha-blue text-3xl md:text-4xl leading-tight mb-6">
-                  {lang === "en" ? "What We" : "Apa yang Kami"}
-                  <span className="italic text-suddha-gold"> {lang === "en" ? "Offer" : "Tawarkan"}</span>
+                  {tx(t.practiceDetail.offerHeading, lang)}
+                  <span className="italic text-suddha-gold"> {tx(t.practiceDetail.offerHeadingAccent, lang)}</span>
                 </h2>
                 <div className="h-1 w-12 bg-suddha-gold mb-6" />
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -146,7 +146,7 @@ export default function PracticeDetailClient({ practice, prevPractice, nextPract
                     )}`}
                     className="inline-flex items-center justify-center gap-2 border border-white/30 text-white font-semibold px-6 py-3 rounded-full text-sm hover:bg-white/10 transition-all duration-200"
                   >
-                    {lang === "en" ? "Send Email" : "Kirim Email"}
+                    {tx(t.practiceDetail.ctaEmail, lang)}
                   </a>
                 </div>
               </div>
@@ -169,13 +169,13 @@ export default function PracticeDetailClient({ practice, prevPractice, nextPract
                       </a>
                     </div>
                     <div className="flex items-start gap-3">
-                      <Phone size={14} className="text-suddha-gold mt-0.5 shrink-0" />
+                      <Mail size={14} className="text-suddha-gold mt-0.5 shrink-0" />
                       <a href={`mailto:${companyInfo.contact.email}`} className="text-white/90 hover:text-suddha-gold transition-colors">
                         {companyInfo.contact.email}
                       </a>
                     </div>
                     <div className="flex items-start gap-3">
-                      <Phone size={14} className="text-suddha-gold mt-0.5 shrink-0" />
+                      <MapPin size={14} className="text-suddha-gold mt-0.5 shrink-0" />
                       <span className="text-white/90">{companyInfo.contact.address}</span>
                     </div>
                   </div>
@@ -219,7 +219,7 @@ export default function PracticeDetailClient({ practice, prevPractice, nextPract
       <section className="bg-suddha-gray/50 py-12">
         <div className="section-padding">
           <p className="text-center text-gray-600 text-sm mb-8">
-            {lang === "en" ? "Explore our other practice areas" : "Jelajahi bidang jasa hukum lainnya"}
+            {tx(t.practiceDetail.exploreOther, lang)}
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <Link

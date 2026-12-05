@@ -7,15 +7,7 @@ import { GraduationCap, ArrowRight } from "lucide-react";
 import { teamMembers, features } from "@/constants/data";
 import { useLanguage } from "@/lib/language-context";
 import { t, tx } from "@/constants/translations";
-
-function getInitials(name: string): string {
-  return name
-    .split(" ")
-    .filter((w) => /^[A-Za-z]/.test(w))
-    .slice(0, 2)
-    .map((w) => w[0].toUpperCase())
-    .join("");
-}
+import { getInitials } from "@/lib/utils";
 
 export default function TeamSection() {
   const { lang } = useLanguage();

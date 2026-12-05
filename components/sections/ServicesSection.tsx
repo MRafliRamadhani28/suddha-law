@@ -31,8 +31,8 @@ export default function ServicesSection() {
             {tx(t.services.sectionLabel, lang)}
           </p>
           <h2 className="font-display font-bold text-white text-3xl md:text-4xl leading-tight mb-4">
-            {lang === "en" ? "Operational" : "Layanan"}
-            <span className="italic text-suddha-gold"> {lang === "en" ? "Services" : "Operasional"}</span>
+            {tx(t.services.heading, lang)}
+            <span className="italic text-suddha-gold"> {tx(t.services.headingAccent, lang)}</span>
           </h2>
           <p className="text-white/90 leading-relaxed">
             {tx(t.services.subHeading, lang)}
@@ -85,9 +85,7 @@ export default function ServicesSection() {
           viewport={{ once: true }}
           transition={{ delay: 0.4 }}
         >
-          {lang === "en"
-            ? "All services are tailored to each client\u2019s specific needs. Contact us to receive a targeted proposal."
-            : "Semua layanan disesuaikan dengan kebutuhan spesifik klien. Hubungi kami untuk mendapatkan penawaran yang tepat sasaran."}
+          {tx(t.services.footnote, lang)}
         </motion.p>
       </div>
     </section>

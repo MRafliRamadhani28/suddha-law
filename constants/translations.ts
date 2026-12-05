@@ -23,7 +23,6 @@ export const t = {
     partner:   { id: "Suddha — Your Partner", en: "Suddha — Your Partner" },
     ctaPrimary:{ id: "Konsultasi Sekarang",   en: "Consult Now" },
     ctaSecondary: { id: "Lihat Layanan Kami", en: "View Our Services" },
-    foundedLabel: { id: "Berdiri",   en: "Founded" },
   },
 
   about: {
@@ -45,26 +44,29 @@ export const t = {
       en: "We are committed to delivering reliable legal services, industry-focused expertise, and cost-efficient solutions for our clients.",
     },
     cta: { id: "Jadwalkan Konsultasi", en: "Schedule a Consultation" },
+    photoLabel: { id: "Tim Kami Beraksi", en: "Our Team in Action" },
+    photoHeading: { id: "Berbagi Ilmu Setiap Bulannya", en: "Knowledge Sharing Every Month" },
+    photoCaption: { id: "Suddha's Review — mengasah kemampuan untuk pelayanan hukum yang lebih baik.", en: "Suddha's Review — building sharper minds for better counsel." },
   },
 
   practices: {
     sectionLabel: { id: "03 — Bidang Jasa",  en: "03 — Practice Areas" },
-    heading:      { id: "Bidang Praktik Kami",en: "Our Practice Areas" },
     subHeading:   {
       id: "Kami memberikan layanan hukum komprehensif di berbagai bidang untuk memenuhi kebutuhan hukum Anda.",
       en: "We provide comprehensive legal services across multiple areas to meet all your legal needs.",
     },
     cta:     { id: "Lihat Detail",      en: "View Details" },
-    explore: { id: "Eksplorasi Semua",  en: "Explore All" },
   },
 
   services: {
     sectionLabel: { id: "04 — Layanan",  en: "04 — Services" },
-    heading:      { id: "Layanan Operasional Kami", en: "Our Operational Services" },
     subHeading:   {
       id: "Rangkaian layanan hukum spesifik yang kami tawarkan untuk mendukung kebutuhan bisnis dan personal Anda.",
       en: "A comprehensive suite of specific legal services we offer to support your business and personal needs.",
     },
+    heading: { id: "Layanan", en: "Operational" },
+    headingAccent: { id: "Operasional", en: "Services" },
+    footnote: { id: "Semua layanan disesuaikan dengan kebutuhan spesifik klien. Hubungi kami untuk mendapatkan penawaran yang tepat sasaran.", en: "All services are tailored to each client\u2019s specific needs. Contact us to receive a targeted proposal." },
   },
 
   testimonials: {
@@ -104,18 +106,18 @@ export const t = {
 
   contact: {
     sectionLabel:  { id: "08 — Kontak", en: "08 — Contact" },
-    heading:       { id: "Hubungi Kami",en: "Get In Touch" },
-    subHeading:    {
-      id: "Kami siap membantu Anda. Hubungi kami melalui WhatsApp, email, atau kunjungi kantor kami di Bandung.",
-      en: "We are ready to assist you. Reach us via WhatsApp, email, or visit our office in Bandung.",
-    },
     labelAddress:  { id: "Alamat",       en: "Address" },
-    labelPhone:    { id: "Telepon",      en: "Phone" },
     labelEmail:    { id: "Email",        en: "Email" },
     labelHours:    { id: "Jam Operasional", en: "Operating Hours" },
     ctaWhatsapp:   { id: "Chat WhatsApp",   en: "Chat on WhatsApp" },
     ctaEmail:      { id: "Kirim Email",     en: "Send Email" },
-    responseTime:  { id: "Respon < 2 jam",  en: "Response < 2 hours" },
+    intro: { id: "Ceritakan masalah Anda kepada kami. Konsultasi pertama gratis \u2014 kami siap membantu menemukan solusi terbaik.", en: "Tell us about your issue. First consultation is free \u2014 we are ready to help find the best solution." },
+    infoTitle: { id: "Informasi Kontak", en: "Contact Information" },
+    labelPhone: { id: "Telepon / WhatsApp", en: "Phone / WhatsApp" },
+    labelCity: { id: "Kota", en: "City" },
+    labelResponse: { id: "Respon Waktu", en: "Response Time" },
+    responseHours: { id: "Jam", en: "Hours" },
+    responseDays: { id: "Hari kerja", en: "Working days" },
   },
 
   footer: {
@@ -141,14 +143,18 @@ export const t = {
     relatedTitle: { id: "Bidang Jasa Lainnya",  en: "Other Practice Areas" },
     prev:         { id: "Sebelumnya",           en: "Previous" },
     next:         { id: "Berikutnya",           en: "Next" },
-    address:      { id: "Alamat",              en: "Address" },
-    phone:        { id: "Telepon",             en: "Phone" },
-    email:        { id: "Email",               en: "Email" },
+    eyebrow: { id: "Bidang Jasa Hukum", en: "Practice Area" },
+    aboutLabel: { id: "Tentang Layanan Ini", en: "About This Service" },
+    aboutHeading: { id: "Solusi Hukum", en: "Trusted" },
+    aboutHeadingAccent: { id: "Terpercaya", en: "Legal Solutions" },
+    offerHeading: { id: "Apa yang Kami", en: "What We" },
+    offerHeadingAccent: { id: "Tawarkan", en: "Offer" },
+    ctaEmail: { id: "Kirim Email", en: "Send Email" },
+    exploreOther: { id: "Jelajahi bidang jasa hukum lainnya", en: "Explore our other practice areas" },
   },
 
   teamDetail: {
     backLabel:          { id: "Kembali ke Beranda",       en: "Back to Home" },
-    educationLabel:     { id: "Pendidikan",               en: "Education" },
     specializationLabel:{ id: "Spesialisasi",             en: "Specialisation" },
     bioLabel:           { id: "Profil Profesional",       en: "Professional Profile" },
     contactCta:         { id: "Konsultasi via WhatsApp",  en: "Consult via WhatsApp" },
@@ -157,6 +163,12 @@ export const t = {
     prev:               { id: "Sebelumnya",               en: "Previous" },
     next:               { id: "Berikutnya",               en: "Next" },
     viewProfile:        { id: "Lihat Profil",             en: "View Profile" },
+    eyebrow: { id: "Anggota Tim", en: "Team Member" },
+    expertiseHeading: { id: "Bidang", en: "Areas of" },
+    expertiseHeadingAccent: { id: "Keahlian", en: "Expertise" },
+    aboutHeading: { id: "Tentang", en: "About" },
+    ctaEmail: { id: "Kirim Email", en: "Send Email" },
+    exploreOther: { id: "Kenali anggota tim kami lainnya", en: "Meet our other team members" },
   },
 } as const;
 

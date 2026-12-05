@@ -85,17 +85,13 @@ export default function CommitmentSection() {
         {/* Text layer */}
         <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 text-center px-6">
           <p className="text-suddha-gold font-semibold text-xs uppercase tracking-widest">
-            {lang === "en" ? "Our Team in Action" : "Tim Kami Beraksi"}
+            {tx(t.commitment.photoLabel, lang)}
           </p>
           <p className="text-white font-display font-bold text-2xl md:text-3xl leading-tight max-w-lg">
-            {lang === "en"
-              ? "Knowledge Sharing Every Month"
-              : "Berbagi Ilmu Setiap Bulannya"}
+            {tx(t.commitment.photoHeading, lang)}
           </p>
           <p className="text-white/70 text-sm max-w-sm leading-relaxed">
-            {lang === "en"
-              ? "Suddha's Review — building sharper minds for better counsel."
-              : "Suddha's Review — mengasah kemampuan untuk pelayanan hukum yang lebih baik."}
+            {tx(t.commitment.photoCaption, lang)}
           </p>
         </div>
       </div>

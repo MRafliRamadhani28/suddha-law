@@ -26,9 +26,7 @@ export default function ContactSection() {
             <span className="italic text-suddha-gold"> Discuss.</span>
           </h2>
           <p className="text-gray-700 leading-relaxed">
-            {lang === "en"
-              ? "Tell us about your issue. First consultation is free \u2014 we are ready to help find the best solution."
-              : "Ceritakan masalah Anda kepada kami. Konsultasi pertama gratis \u2014 kami siap membantu menemukan solusi terbaik."}
+            {tx(t.contact.intro, lang)}
           </p>
         </motion.div>
 
@@ -54,7 +52,7 @@ export default function ContactSection() {
             {/* Content — sits above overlay */}
             <div className="relative z-10">
             <p className="text-suddha-gold font-semibold mb-6">
-              {lang === "en" ? "Contact Information" : "Informasi Kontak"}
+              {tx(t.contact.infoTitle, lang)}
             </p>
 
             <div className="space-y-5">
@@ -75,7 +73,7 @@ export default function ContactSection() {
                   <Phone size={16} className="text-suddha-gold" />
                 </div>
                 <div>
-                  <p className="text-white/60 text-xs uppercase mb-1">{lang === "en" ? "Phone / WhatsApp" : "Telepon / WhatsApp"}</p>
+                  <p className="text-white/60 text-xs uppercase mb-1">{tx(t.contact.labelPhone, lang)}</p>
                   <a
                     href={companyInfo.contact.whatsapp}
                     className="text-white hover:text-suddha-gold transition-colors"
@@ -169,17 +167,17 @@ export default function ContactSection() {
             <div className="grid grid-cols-2 gap-4">
               <div className="bg-suddha-gray p-5 rounded-xl">
                 <p className="text-suddha-gold font-semibold text-sm mb-1">
-                  {lang === "en" ? "City" : "Kota"}
+                  {tx(t.contact.labelCity, lang)}
                 </p>
                 <p className="text-suddha-blue font-display font-bold text-xl">Bandung</p>
                 <p className="text-gray-600 text-sm">Jawa Barat, Indonesia</p>
               </div>
               <div className="bg-suddha-gray p-5 rounded-xl">
                 <p className="text-suddha-gold font-semibold text-sm mb-1">
-                  {lang === "en" ? "Response Time" : "Respon Waktu"}
+                  {tx(t.contact.labelResponse, lang)}
                 </p>
-                <p className="text-suddha-blue font-display font-bold text-xl">&lt; 2 {lang === "en" ? "Hours" : "Jam"}</p>
-                <p className="text-gray-600 text-sm">{lang === "en" ? "Working days" : "Hari kerja"}</p>
+                <p className="text-suddha-blue font-display font-bold text-xl">&lt; 2 {tx(t.contact.responseHours, lang)}</p>
+                <p className="text-gray-600 text-sm">{tx(t.contact.responseDays, lang)}</p>
               </div>
             </div>
           </motion.div>

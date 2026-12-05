@@ -15,15 +15,7 @@ import {
 import { teamMembers, companyInfo, type TeamMember } from "@/constants/data";
 import { useLanguage } from "@/lib/language-context";
 import { t, tx } from "@/constants/translations";
-
-function getInitials(name: string): string {
-  return name
-    .split(" ")
-    .filter((w) => /^[A-Za-z]/.test(w))
-    .slice(0, 2)
-    .map((w) => w[0].toUpperCase())
-    .join("");
-}
+import { getInitials } from "@/lib/utils";
 
 interface Props {
   member: TeamMember;
@@ -90,7 +82,7 @@ export default function TeamDetailClient({
             {/* Name & Title */}
             <div className="flex-1">
               <p className="text-suddha-gold text-xs tracking-[0.2em] uppercase font-semibold mb-2">
-                {lang === "en" ? "Team Member" : "Anggota Tim"}
+                {tx(t.teamDetail.eyebrow, lang)}
               </p>
               <h1 className="font-display font-bold text-white text-3xl md:text-4xl lg:text-5xl leading-tight mb-2">
                 {member.name}
@@ -124,10 +116,10 @@ export default function TeamDetailClient({
                   {tx(t.teamDetail.specializationLabel, lang)}
                 </p>
                 <h2 className="font-display font-bold text-suddha-blue text-3xl md:text-4xl leading-tight mb-6">
-                  {lang === "en" ? "Areas of" : "Bidang"}
+                  {tx(t.teamDetail.expertiseHeading, lang)}
                   <span className="italic text-suddha-gold">
                     {" "}
-                    {lang === "en" ? "Expertise" : "Keahlian"}
+                    {tx(t.teamDetail.expertiseHeadingAccent, lang)}
                   </span>
                 </h2>
                 <div className="h-1 w-12 bg-suddha-gold mb-6" />
@@ -150,7 +142,7 @@ export default function TeamDetailClient({
                   {tx(t.teamDetail.bioLabel, lang)}
                 </p>
                 <h2 className="font-display font-bold text-suddha-blue text-3xl md:text-4xl leading-tight mb-6">
-                  {lang === "en" ? "About" : "Tentang"}
+                  {tx(t.teamDetail.aboutHeading, lang)}
                   <span className="italic text-suddha-gold">
                     {" "}
                     {member.name.split(",")[0]}
@@ -207,7 +199,7 @@ export default function TeamDetailClient({
                     )}`}
                     className="inline-flex items-center justify-center gap-2 border border-white/30 text-white font-semibold px-6 py-3 rounded-full text-sm hover:bg-white/10 transition-all duration-200"
                   >
-                    {lang === "en" ? "Send Email" : "Kirim Email"}
+                    {tx(t.teamDetail.ctaEmail, lang)}
                   </a>
                 </div>
               </div>
@@ -316,9 +308,7 @@ export default function TeamDetailClient({
       <section className="bg-suddha-gray/50 py-12">
         <div className="section-padding">
           <p className="text-center text-gray-600 text-sm mb-8">
-            {lang === "en"
-              ? "Meet our other team members"
-              : "Kenali anggota tim kami lainnya"}
+            {tx(t.teamDetail.exploreOther, lang)}
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <Link
